@@ -1,0 +1,6 @@
+Agriculture: interval x = 3.0878, 2.6645, 2.4254; duration-weighted mean 2.7428
+Private business: interval x = 1.3034, 1.9957, 2.7464; duration-weighted mean 1.9951
+Private business duration-weighted mean: ours 1.9951, rounds to 2.0, paper 2.0 (Table 4): pass
+Agriculture duration-weighted mean: ours 2.7428, rounds to 2.74, paper 2.74 (Table 4): pass
+Agriculture last interval (2000-2021): ours 2.4254, rounds to 2.4, paper 2.4 (Table 5): pass
+Figure 4 read (Stop S4 check): PASS

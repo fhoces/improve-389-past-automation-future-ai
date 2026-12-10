@@ -1,0 +1,12 @@
+Gate (plan action 1, L1 and L2), searched by the coordinating agent on 2026-12-09; copied from the row's wiki,
+section "Improvement log (2026-12-09, plan and gate)".
+L1, https://web.stanford.edu/~chadj/ (2026-12-09): lists the paper ("November 2026, Version 1.0"; the PDF is the saved
+  copy by hash), the online appendix and the slides; no replication file for this paper. Its datasets page holds files
+  for older papers only. Result: nothing.
+L2, https://christophertonetti.com/files/papers/ as a listing (2026-12-09): 404. GitHub code search for the five
+  program names of APP page A-24 (ExactAutomationRate.py, load_exact_x.m, DecomposeAutomationRate.py, accounting.m,
+  MainAccountingTable.m) (2026-12-09): 0 results. Result: nothing.
+Verdict: no package, no programs, no version later than 1.0. Stop S1 not reached; the build goes on.
+BLS input (plan action 2): downloaded by the project lead in his Chrome on 2026-12-10 from
+  https://www.bls.gov/productivity/tables/total-factor-productivity-major-sectors.xlsx
+  sha256 240c3be8489190bce9256e9b18d3a84eb32b349cd2248cfc5d90bb6be12456e9 (copied to inputs/ with the same hash).

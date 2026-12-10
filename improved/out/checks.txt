@@ -1,0 +1,18 @@
+Checks against the authors, whole period 1950-2023 (percent per year; s_K a fraction)
+column  ours      paper   ours rounded as printed  gap      where
+g_A       1.9549   1.900  2.0      differs  +0.0549  Table 2 (PDF page 20)
+g_A       1.9549   1.950  1.95     same     +0.0049  implied by b bar = -0.55 and x bar = 2.00 (pages A-23, A-38, A-39)
+x         1.9951   2.000  2.0      same     -0.0049  Table 4 (PDF page 28); Table D.1 (page A-18)
+b        -0.5391  -0.600  -0.5     differs  +0.0609  Table 6, Panel A (PDF page 31)
+b        -0.5391  -0.550  -0.54    differs  +0.0109  Z0 = -1.05 less psi_l0 = 0.5 (pages A-38, A-39)
+g_TFP     1.1665   1.160  1.17     differs  +0.0065  endpoints (page A-18)
+g_TFP     1.1665   1.200  1.2      same     -0.0335  Table 2 (PDF page 20); Table 6
+s_K       0.3477   0.347  0.348    differs  +0.0007  page A-18
+s_K       0.3477   0.350  0.35     same     -0.0023  Table 2; Table 6
+g_B      -0.3127  -0.300  -0.3     same     -0.0127  Table 2 (PDF page 20)
+d         4.8402   4.900  4.8      differs  -0.0598  Table 6, Panel A, private business (PDF page 31)
+d         4.8402   4.930  4.84     differs  -0.0898  page A-19, after equation (D.22)
+
+Main output: automation boost d bar = 4.8402 against 4.9 (Table 6) and 4.93 (page A-19); gap -0.0598 (-1.22 percent of 4.9), -0.0898 against 4.93.
+Match rule: within 4 percent of 4.9 (4.70 to 5.10): yes; rounds to 4.9 (4.85 to 4.95): no; same sign: yes.
+Verdict: WITHIN 4 PERCENT, DOES NOT ROUND TO 4.9 (plan: report both, the project lead rules)

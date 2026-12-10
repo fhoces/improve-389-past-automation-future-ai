@@ -1,0 +1,25 @@
+Data gate (plan action 5), benchmark years [1950, 1975, 2000, 2023]
+TFP growth 1950-2023 by endpoints: ours 1.1665, paper 1.16 (page A-18) and 1.2 (Table 2), gap +0.0065: pass
+Output per unit of labor input growth: ours 1.9107, paper 1.9 (page A-38), gap +0.0107 (rounds to 1.9)
+Labor share candidate: BLS labor share series (compensation over combined input costs, 3 decimals)
+  s_K 1950: ours 34.70, paper 34.7 (Table J.1, page A-41), gap +0.00 pp: pass
+  s_K 1975: ours 33.10, paper 33.1 (Table J.1, page A-41), gap -0.00 pp: pass
+  s_K 2000: ours 32.80, paper 32.8 (Table J.1, page A-41), gap -0.00 pp: pass
+  s_K 2023: ours 42.60, paper 42.0 (Table J.1, page A-41), gap +0.60 pp: pass
+  s_K whole-period (duration-weighted interval means): ours 0.3477, paper 0.347 (page A-18), gap +0.0007
+Labor share candidate: labor compensation / (labor compensation + capital costs), full precision
+  s_K 1950: ours 34.75, paper 34.7 (Table J.1, page A-41), gap +0.05 pp: pass
+  s_K 1975: ours 33.14, paper 33.1 (Table J.1, page A-41), gap +0.04 pp: pass
+  s_K 2000: ours 32.81, paper 32.8 (Table J.1, page A-41), gap +0.01 pp: pass
+  s_K 2023: ours 42.59, paper 42.0 (Table J.1, page A-41), gap +0.59 pp: pass
+  s_K whole-period (duration-weighted interval means): ours 0.3480, paper 0.347 (page A-18), gap +0.0010
+Labor share candidate: labor compensation / current-dollar value-added output
+  s_K 1950: ours 34.87, paper 34.7 (Table J.1, page A-41), gap +0.17 pp: pass
+  s_K 1975: ours 33.33, paper 33.1 (Table J.1, page A-41), gap +0.23 pp: pass
+  s_K 2000: ours 32.81, paper 32.8 (Table J.1, page A-41), gap +0.01 pp: pass
+  s_K 2023: ours 42.59, paper 42.0 (Table J.1, page A-41), gap +0.59 pp: pass
+  s_K whole-period (duration-weighted interval means): ours 0.3488, paper 0.347 (page A-18), gap +0.0018
+Verdict for the BLS labor share series: PASS
+  capital-share gate with s_L: pass
+  capital-share gate with s_L_comp_over_costs: pass
+  capital-share gate with s_L_comp_over_va: pass

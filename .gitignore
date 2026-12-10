@@ -1,0 +1,5 @@
+improved/inputs/*.xlsx
+improved/inputs/*.csv
+__pycache__/
+tmp*/
+*.pdf

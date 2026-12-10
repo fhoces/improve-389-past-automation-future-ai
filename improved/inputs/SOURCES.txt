@@ -1,0 +1,6 @@
+Public inputs (not in this repository; put them in this folder; hashes of the copies used in the .sha256 files).
+
+total-factor-productivity-major-sectors-historical.xlsx: U.S. Bureau of Labor Statistics, "Historical total factor productivity measures (SIC 1948-87 linked to NAICS 1987-present)", https://www.bls.gov/productivity/tables/total-factor-productivity-major-sectors-historical.xlsx (release of November 20, 2026). Gives every benchmark year.
+total-factor-productivity-major-sectors.xlsx: BLS, "Total factor productivity by major sectors: private business and private nonfarm business", https://www.bls.gov/productivity/tables/total-factor-productivity-major-sectors.xlsx (same release, 1987 to 2025). Second input, compared on the years both cover: identical.
+The paper's PDF (for the Figure 4 read): Version 1.0, https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf
+bls.gov may refuse scripted downloads; download in a browser.

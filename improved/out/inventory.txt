@@ -1,0 +1,52 @@
+Inventory of inputs/total-factor-productivity-major-sectors.xlsx (plan action 3), 2026-12-10
+sha256 240c3be8489190bce9256e9b18d3a84eb32b349cd2248cfc5d90bb6be12456e9
+Release printed in the file: "Data released November 20, 2026; Bureau of Labor Statistics, Office of Productivity
+and Technology" (sheets ReadMe, Annual, Periods).
+Sheets: Annual (125 rows x 44 columns: 5 label columns + years 1987 to 2025), Periods (1987-2025, 1990-2000,
+2000-2007, 2007-2019, 2019-2025), MachineReadable (4,758 data rows: NAICS, Sector, Basis, Measure, Units, Year,
+Value), ReadMe.
+Sectors: XG private nonfarm business; PG private business. Basis: All workers.
+Years present: 1987 to 2025 (39 years), in every sheet and every series.
+Private business (PG) series needed by the plan, all present for 1987 to 2025:
+  Total factor productivity, Index (2017=100)
+  Real value-added output, Index (2017=100)
+  Labor input, Index (2017=100)
+  Labor share, Percentage (stored as a fraction, 0.668 in 1987)
+  also: Capital share, Labor compensation and Capital costs and Value-added output (billions of current dollars),
+  Labor productivity (index).
+Values at the benchmark years present (PG):
+  year  TFP      Y        L        s_L    s_K    labor comp  capital costs  VA output (current $bn)
+  2000  86.939   68.233   88.270   0.672  0.328  4924.832    2404.633       7329.466
+  2023  106.105  118.581  108.265  0.574  0.426  11571.225   8583.862       20155.086
+  (Labor comp + capital costs = value-added output in each year: the BLS shares are over value-added output,
+  which equals combined input costs in these accounts.)
+Check of action 3: 1950 and 1975 are NOT present for any series (the file starts in 1987). 2000 and 2023 are present.
+Result: Stop S2 ("misses a benchmark year").
+Side reading, not a gate result: the capital shares the file gives at 2000 and 2023 are 32.8 and 42.6 percent,
+against Table J.1 (APP page A-41) 32.8 and 42.0.
+
+Second file, after the adviser's answer (option a), 2026-12-10:
+inputs/total-factor-productivity-major-sectors-historical.xlsx
+sha256 65e6e323b4af0ebbf9e2ea37650e60ec2c2038583f661d45482123ad053e5a8b
+Source: https://www.bls.gov/productivity/tables/total-factor-productivity-major-sectors-historical.xlsx,
+"Historical total factor productivity measures (SIC 1948-87 linked to NAICS 1987-present)".
+Release printed in the file: "Data released November 20, 2026" (same release as the first file).
+Sheets: Annual (125 rows x 83 columns: 5 label columns + years 1948 to 2025), Periods, MachineReadable (9,516
+data rows), ReadMe. Sectors PG (private business) and XG (private nonfarm business), the same 62 PG measure-unit
+pairs as the first file, each with 78 years, 1948 to 2025.
+Check of action 3: 1950, 1975, 2000 and 2023 present for TFP, real value-added output, labor input and the labor
+share (also labor compensation, capital costs, value-added output in current dollars). PASS.
+Which file gives which years: every benchmark value comes from the historical file (1950, 1975, 2000, 2023).
+The first file (1987 to 2025) is kept as a second input: on 1987 to 2025 the two files agree exactly on every
+series used (largest absolute difference 0 for TFP, Y, L, labor share, capital share, labor compensation, capital
+costs, value-added output; inputs/bls_pb_overlap.csv). No vintage question between the two files.
+Benchmark values (inputs/bls_pb_benchmarks.csv):
+  year  TFP      Y        L        s_L
+  1950  45.282   10.974   40.420   0.653
+  1975  70.061   26.541   50.095   0.669
+  2000  86.939   68.233   88.270   0.672
+  2023  106.105  118.581  108.265  0.574
+Labor share definitions: the BLS labor share series equals labor compensation / (labor compensation + capital
+costs) to its 3 printed decimals (largest gap 0.0005 over 1948 to 2025). Compensation over current-dollar
+value-added output differs before 1987 (largest gap 0.0074; at 1950 0.6513 against 0.653), because value-added
+output and combined costs differ by up to 0.3 percent in the linked SIC years.
