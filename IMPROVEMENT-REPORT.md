@@ -5,8 +5,8 @@
 | Study | Past Automation and Future AI: How Weak Links Tame the Growth Explosion |
 | Authors | Charles I. Jones and Christopher Tonetti |
 | Version used | Version 1.0, November 2026 |
-| Census score before | 4 of 7: data public, the authors' code not published |
-| Census score after | 6 of 7: re-runs with our code from public BLS data prepared by us, the automation rates taken as printed from Figure 4; within 4 percent of the paper's main number |
+| Census score before | 3 of 6: data public, the authors' code not published |
+| Census score after | 5 of 6: re-runs with our code from public BLS data prepared by us, the automation rates taken as printed from Figure 4; within 4 percent of the paper's main number |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 7.68 dollars at list prices (writing and running the code 3.18; search for materials, advice, the data downloads and checks 4.50). Writing the improvement plan cost 3.17 more |
@@ -14,8 +14,8 @@
 ## 1. Summary
 The authors' code is not published. This repository adds Python code, written from the paper's appendix, for its main
 number: the automation boost for the private business sector, 1950 to 2023 (Table 6, Panel A), printed as 4.9 percentage
-points a year (4.93 in the appendix). On public BLS data it gives 4.84, 1.2 percent below 4.9. The score rises from 4 to 6
-of 7, by the project lead's ruling that a gap within 4 percent is a match. The number rounds to 4.8, not 4.9; the report
+points a year (4.93 in the appendix). On public BLS data it gives 4.84, 1.2 percent below 4.9. The score rises from 3 to 5
+of 6, by the project lead's ruling that a gap within 4 percent is a match. The number rounds to 4.8, not 4.9; the report
 says so.
 
 ## 2. What the authors published
