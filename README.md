@@ -5,7 +5,9 @@ Version 1.0, November 2026.
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
 This repository holds the code of one improvement made by the census of quantitative analyses of AI and the US economy.
-It was carried out on 10 December 2026. It holds code and its outputs, and no input data.
+It was carried out on 10 December 2026. It holds code and its outputs, and no input data. The main number, 4.84 against the printed 4.9,
+is within 4 percent but does not round to the printed digits: since 29 December 2026 the study scores 4 of 6 (runs, does not match), not 5;
+see the note of that date in the report.
 
 ## What is original and what is improved
 
