@@ -6,7 +6,7 @@
 | Authors | Charles I. Jones and Christopher Tonetti |
 | Version used | Version 1.0, November 2026 |
 | Census score before | 3 of 6: data public, the authors' code not published |
-| Census score after | 4 of 6 since 29 December 2026 (runs, does not match): re-runs with our code from public BLS data prepared by us, the automation rates taken as printed from Figure 4; within 4 percent of the paper's main number, but it does not round to the printed digits. Filed at 5 on 10 December 2026 (note of 29 December 2026 below) |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6 since 29 December 2026 (runs, does not match): re-runs with our code from public BLS data prepared by us, the automation rates taken as printed from Figure 4; within 4 percent of the paper's main number, but it does not round to the printed digits. Filed at 5 on 10 December 2026 (note of 29 December 2026 below) |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 7.68 dollars at list prices (writing and running the code 3.18; search for materials, advice, the data downloads and checks 4.50). Writing the improvement plan cost 3.17 more |
@@ -71,3 +71,9 @@ Command in the top README.
 ## 9. Files
 - `original/`: a README on what the authors published and where we looked.
 - `improved/`: the code, the outputs (`out/`), and the input sources and hashes.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 4.84 against the printed 4.9 is 1.2 percent below: a match. The study is back at 5 of 6, its level from 10 December 2026 until the full match rule moved it to 4 earlier on 29 December 2026 (note above).
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
