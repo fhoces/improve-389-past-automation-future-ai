@@ -5,7 +5,7 @@
 | Study | Past Automation and Future AI: How Weak Links Tame the Growth Explosion |
 | Authors | Charles I. Jones and Christopher Tonetti |
 | Version used | Version 1.0, November 2026 |
-| Census score before | 3 of 6: data public, the authors' code not published |
+| Census score before | 2 of 6 since 26 December 2026: method described in detail; no code or data published by the authors. Before that date: 3 of 6: data public, the authors' code not published |
 | Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6 since 29 December 2026 (runs, does not match): re-runs with our code from public BLS data prepared by us, the automation rates taken as printed from Figure 4; within 4 percent of the paper's main number, but it does not round to the printed digits. Filed at 5 on 10 December 2026 (note of 29 December 2026 below) |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
@@ -26,7 +26,7 @@ The authors' code is not published. This repository adds Python code, written fr
 number: the automation boost for the private business sector, 1950 to 2023 (Table 6, Panel A), printed as 4.9 percentage
 points a year (4.93 in the appendix). On public BLS data it gives 4.84, 1.2 percent below 4.9. The score rose from 3 to 5
 of 6 by the project lead's ruling that a gap within 4 percent is a match; since 29 December 2026, under the full match
-rule, it is 4 of 6, because the number rounds to 4.8, not 4.9.
+rule, it was 4 of 6 for some hours, because the number rounds to 4.8, not 4.9. It is 5 of 6 now, up from 2 (notes of 29 and 31 December 2026).
 
 ## 2. What the authors published
 The paper and its appendix, with no code. Details in `original/README.md`.
@@ -77,3 +77,9 @@ Command in the top README.
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 4.84 against the printed 4.9 is 1.2 percent below: a match. The study is back at 5 of 6, its level from 10 December 2026 until the full match rule moved it to 4 earlier on 29 December 2026 (note above).
 
 29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
+## Note of 31 December 2026: the level of the study
+
+The levels stated in this repository were compared with the census on this date and corrected. Nothing in the code or the results changed. The study as published has been at 2 since 26 December 2026, when a new search confirmed that its authors published no code and no data; this repository still said 3.
+
+31 December 2026: as published 2 of 6; with this improvement 5 of 6.
